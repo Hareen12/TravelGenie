@@ -1,0 +1,6 @@
+.env
+/tools/__pycache__/
+/__pycache__/
+*.mp4
+flights_data.json
+flights_data.csv
